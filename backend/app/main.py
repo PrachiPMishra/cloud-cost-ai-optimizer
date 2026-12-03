@@ -1,6 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+from app.api.admin import router as admin_router
 from app.api.agent import router as agent_router
 from app.api.agent_trace import router as agent_trace_router
 from app.api.cost import router as cost_router
@@ -52,3 +53,4 @@ app.include_router(usage_router, prefix="/api/usage", tags=["usage"])
 app.include_router(agent_router, prefix="/api/agent", tags=["agent"])
 app.include_router(agent_trace_router, prefix="/api/agent-trace", tags=["agent-trace"])
 app.include_router(settings_router, prefix="/api/settings", tags=["settings"])
+app.include_router(admin_router, prefix="/api/admin", tags=["admin"])
