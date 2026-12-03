@@ -10,7 +10,7 @@ interface AppContextValue {
 const AppContext = createContext<AppContextValue | null>(null)
 
 export function AppProvider({ children }: { children: ReactNode }) {
-  const [provider, setProvider] = useState('aws')
+  const [provider, setProvider] = useState('synthetic')
   const [resourceId, setResourceId] = useState('')
 
   return (

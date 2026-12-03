@@ -29,6 +29,10 @@ class Settings(BaseSettings):
     # this list updated for every branch.
     allowed_origins: str = ""
 
+    # Shared secret for POST /api/admin/maintenance. Empty (the default)
+    # disables that endpoint entirely (it returns 404).
+    admin_token: str = ""
+
     gemini_api_key: str = ""
     gemini_model: str = "gemini-2.5-flash"
 
